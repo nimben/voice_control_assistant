@@ -1,0 +1,28 @@
+# Voice Control YouTube Assistant 🎙️
+
+This is a Chrome Extension designed to control YouTube playback using voice commands. It's a great project for exploring how the **Web Speech API** interacts with real-world websites.
+
+## 🌟 Features
+
+* **Voice Recognition:** Uses the browser's built-in engine to listen for commands.
+* **Smart Skip:** Listens for the keyword "Skip" to trigger ad-skipping logic.
+* **Simulated Interaction:** Uses advanced mouse event simulation to try and bypass button restrictions.
+* **Automatic Restart:** The assistant stays "awake" even after long pauses.
+
+## 🛠️ How to Install
+
+1. **Download** the `manifest.json` and `content.js` files into a single folder.
+2. Open Chrome and navigate to `chrome://extensions/`.
+3. Turn on **Developer Mode** (top right corner).
+4. Click **Load Unpacked** and select the folder you created.
+5. Open YouTube, **click anywhere on the page once** (to enable the microphone), and start talking!
+
+## ⚠️ Note on YouTube Security
+
+Because of YouTube's high-level security and frequent updates, this extension may occasionally be blocked or fail to trigger the "Skip" button. If this script is blocked by YouTube's security, check out my **YouTube Voice Player Clone** project, which uses the official YouTube API for a more stable experience!
+
+## 📜 How it Works
+
+* The script scans the page for any element containing the text "Skip".
+* When it hears the command, it dispatches a sequence of `mousedown`, `mouseup`, and `click` events to mimic a real human interaction.
+
